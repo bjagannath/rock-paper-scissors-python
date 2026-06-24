@@ -85,6 +85,6 @@ This project helps beginners learn:
 
 ## 👨‍💻 Author
 
-Jagannath B
+Jagannath Barik
 
 If you like this project, feel free to ⭐ the repository!
